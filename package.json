@@ -1,0 +1,19 @@
+{
+  "name": "survey-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "3-question survey app that stores answers JSON into SQLite",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  }
+}
